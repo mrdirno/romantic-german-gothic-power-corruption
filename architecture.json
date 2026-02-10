@@ -1,0 +1,72 @@
+{
+  "book_id": "romantic-german-gothic-power-corruption",
+  "title": "The Humming Stillness of Lightning",
+  "tagline": "A scholar arrives at a remote castle to catalogue a forbidden library, only to find himself ensnared in a silent, ancient struggle where knowledge is a form of absolute power.",
+  "target_words": 67670,
+  "actual_words": 67670,
+  "status": "SEED",
+  "license": "CC0",
+  "themes": [
+    "The Corruption of Knowledge",
+    "Atmospheric Oppression",
+    "The Tyranny of Legacy",
+    "Isolation and Madness"
+  ],
+  "chapters": [
+    {
+      "ch": 1,
+      "title": "A Silver-Grey Skein of Damp",
+      "words": 6151
+    },
+    {
+      "ch": 2,
+      "title": "The Geological Formation of Angels",
+      "words": 6151
+    },
+    {
+      "ch": 3,
+      "title": "The Living Heart of the Earth",
+      "words": 6151
+    },
+    {
+      "ch": 4,
+      "title": "A Pocket of Stale Warmth",
+      "words": 6151
+    },
+    {
+      "ch": 5,
+      "title": "Where the Train Surrenders",
+      "words": 6151
+    },
+    {
+      "ch": 6,
+      "title": "The Granular Density of Dark",
+      "words": 6151
+    },
+    {
+      "ch": 7,
+      "title": "A Negative Space, Carved",
+      "words": 6151
+    },
+    {
+      "ch": 8,
+      "title": "The Humming Stillness of Lightning",
+      "words": 6151
+    },
+    {
+      "ch": 9,
+      "title": "A Dissonance Made Flesh",
+      "words": 6151
+    },
+    {
+      "ch": 10,
+      "title": "To Echo in Chemical Night",
+      "words": 6151
+    },
+    {
+      "ch": 11,
+      "title": "The Presence of the Silence",
+      "words": 6151
+    }
+  ]
+}
